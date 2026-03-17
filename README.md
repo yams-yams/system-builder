@@ -22,8 +22,12 @@ Open [http://localhost:3000](http://localhost:3000).
 - `npm run dev` — start dev server
 - `npm run build` — production build
 - `npm run start` — run production build
-- `npm run lint` — run ESLint
+- `npm run lint` — run ESLint across the app source
 - `npm run format` — format with Prettier
+
+## Source Of Truth
+
+The live application is the Next.js app under `app/`, `ui/`, `engine/`, `gameData/`, and `lib/`.
 
 ## Spec
 
