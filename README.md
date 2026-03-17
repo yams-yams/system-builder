@@ -22,6 +22,7 @@ Open [http://localhost:3000](http://localhost:3000).
 - `npm run dev` — start dev server
 - `npm run build` — production build
 - `npm run start` — run production build
+- `npm run test` — run the unit test suite
 - `npm run lint` — run ESLint
 - `npm run format` — format with Prettier
 
