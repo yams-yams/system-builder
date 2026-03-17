@@ -124,6 +124,7 @@ const S = {
     width: "100%",
     height: "100%",
     zIndex: 1,
+    pointerEvents: "none",
   },
   canvas: {
     flex: 1,
@@ -976,7 +977,7 @@ export default function SystemBuilder() {
                     fill="#13131f"
                     stroke={color}
                     strokeWidth={1.5}
-                    style={{ cursor: "pointer" }}
+                    style={{ cursor: "pointer", pointerEvents: "all" }}
                     onClick={(e) => {
                       e.stopPropagation();
                       deleteEdge(edge.id);
